@@ -1,0 +1,24 @@
+{
+  "name": "braintype",
+  "version": "1.0.0",
+  "description": "Think it. Type it.",
+  "keywords": [
+    "Think",
+    "Type"
+  ],
+  "homepage": "https://github.com/BeastLionGaming1/BrainType-npm#readme",
+  "bugs": {
+    "url": "https://github.com/BeastLionGaming1/BrainType-npm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeastLionGaming1/BrainType-npm.git"
+  },
+  "license": "ISC",
+  "author": "BeastLion LLC",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
